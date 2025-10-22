@@ -1,0 +1,1 @@
+{"version":3,"file":"shape.d.ts","sourceRoot":"","sources":["../../src/Exam/shape.ts"],"names":[],"mappings":"AAAA,qBAAa,KAAK;IACd,OAAO,CAAC,KAAK,CAAQ;IACrB,OAAO,CAAC,MAAM,CAAS;gBAEX,KAAK,EAAC,MAAM,EAAC,MAAM,EAAC,OAAO;IAKhC,QAAQ;IAIR,SAAS;IAIT,QAAQ;IAIR,SAAS;IAIT,QAAQ,CAAC,KAAK,EAAC,MAAM,EAAC,MAAM,EAAC,OAAO;CAI9C"}

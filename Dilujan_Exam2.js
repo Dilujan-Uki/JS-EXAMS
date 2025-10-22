@@ -3,24 +3,19 @@ function main(){
     let row=1;
     let ticket=winningDigits(row,col);
     let player=[1,2,3,4,5,6,7,8];
-    compareWinningNumber(ticket,player)
-    printAray(ticket)
+    console.log(compareWinningNumber(ticket,player))
+  
 }
 main();
-function winningDigits(row,col){
-    let mat=Array.from({length:row},()=> new Array(col).fill(0));
-    for(let i=0; i<row; i++){
-     for(let j=0;j<col; j++){
-        mat[i][j]=Math.floor(Math.random()*9+1);
-     }
+function winningDigits(){
+    let mat=[];
+    for(let i=0; i<8; i++){
+        mat.push(Math.floor(Math.random()*9+1));
     }
+
     return mat;
 }
-function printAray(mat){
-    for(let i=0;i<mat.length;i++){
-        console.log(mat[i]);
-    }
-}
+
 function compareWinningNumber(ticket,player){
     let mat=[];
     for(let i=0; i<ticket.length; i++){
